@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eeeeee;
+  color: #222222;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #d32f2f;
+  color: #ffffff;
+  padding: 25px 15px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+header p {
+  margin: 8px 0 0 0;
+  font-size: 15px;
+  color: #ffcccc;
+}
+
+main {
+  max-width: 750px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.post {
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.post h2 {
+  font-size: 20px;
+  margin-top: 0;
+  color: #b71c1c;
+}
+
+.autor {
+  font-size: 13px;
+  color: #b71c1c;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.texto-post {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #333333;
+}
+
+.espaco-imagem {
+  margin: 15px 0;
+  text-align: center;
+}
+
+.espaco-imagem img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #999999;
+}
+
+.reacoes {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btn-reacao {
+  background-color: #f1f1f1;
+  border: 1px solid #cccccc;
+  padding: 5px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+  color: #666666;
+  background-color: #e0e0e0;
+  margin-top: 40px;
+}
